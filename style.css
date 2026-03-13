@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+/* Left Section */
+.left {
+    width: 50vw;
+    height: 100vh;
+    text-align: center;
+    align-content: center;
+    overflow: auto;
+    background: linear-gradient(to right, lightblue, lightyellow);
+}
+
+.left img {
+    width: 90%;
+}
+/* Left section*/
+
+/* Right Section */
+.right {
+    background-color: rgba(210, 237, 246, 0.504);
+    padding: 75px;
+    width: 50vw;
+    height: 100vh;
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    gap: 20px;
+    overflow: auto;
+}
+
+.right > div {
+    display: grid;
+    margin: 10px 0;
+}
+
+/* Header */
+#header {
+    justify-items: center;
+    padding: 10px;
+}
+
+h1 {
+    font-size: 45px;
+    color: darkblue;
+}
+/* Header */
+
+/* Email and Password */
+label {
+    color: rgb(50, 49, 49);
+}
+
+input {
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    border: none;
+}
+
+/* Forgot Password */
+#pass > a {
+    color: black;
+    text-decoration: none;
+    text-align: end;
+}
+
+#pass > a:hover {
+    color: rgb(42, 226, 165);
+}
+/* Forgot Password */
+
+/* Email and Password */
+
+
+/* Button */
+button {
+    padding: 25px;
+    margin: 10px;
+    color: rgb(103, 95, 95);
+    background: linear-gradient(to right, lightblue, lightyellow);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(to left, lightblue, lightyellow);
+    color: black;
+}
+/* Button */
+
+/* Footer */
+p {
+    text-align: center;
+}
+
+p > a {
+    text-decoration: none;
+}
+/* Footer */
+
+/* Right Section */
+
+/* For small screens (used help of AI and net) */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100vw;
+        height: auto;
+    }
+}
+/* For small screens (used help of AI and net) */
